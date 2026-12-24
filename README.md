@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/0877-stone-game) |
+| [1929-concatenation-of-array](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/1929-concatenation-of-array) |
 | [3731-find-missing-elements](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/0258-add-digits) |
+| [1929-concatenation-of-array](https://github.com/UtkarshSrivastava1139/LeetCode_DSA/tree/master/1929-concatenation-of-array) |
 ## Number Theory
 |  |
 | ------- |
